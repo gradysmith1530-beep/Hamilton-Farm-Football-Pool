@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:00:52+00:00",
+ "updated": "2026-12-04T04:59:23+00:00",
  "week": 15,
  "owners": [
   "Kevin",
@@ -26,11 +26,11 @@
   "MikeChuck": 78,
   "Grady": 75,
   "Woj": 75,
-  "Rick": 89,
+  "Rick": 90,
   "Fritzletta": 84
  },
  "losses": {
-  "Kevin": 45,
+  "Kevin": 46,
   "Austin": 61,
   "Moskows": 82,
   "MikeChuck": 64,
@@ -42,7 +42,7 @@
  "records": {
   "Rams": {
    "w": 7,
-   "l": 4,
+   "l": 5,
    "t": 0
   },
   "Saints": {
@@ -411,7 +411,7 @@
    "t": 1
   },
   "Chiefs": {
-   "w": 8,
+   "w": 9,
    "l": 3,
    "t": 0
   },
@@ -1440,7 +1440,7 @@
   },
   {
    "week": 15,
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "totals": {
     "Kevin": 95,
     "Austin": 80,
@@ -1448,7 +1448,7 @@
     "MikeChuck": 78,
     "Grady": 75,
     "Woj": 75,
-    "Rick": 89,
+    "Rick": 90,
     "Fritzletta": 84
    },
    "gained": {
@@ -1458,7 +1458,7 @@
     "MikeChuck": 0,
     "Grady": 2,
     "Woj": 2,
-    "Rick": 2,
+    "Rick": 3,
     "Fritzletta": 2
    }
   }
