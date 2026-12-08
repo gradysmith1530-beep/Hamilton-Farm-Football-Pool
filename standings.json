@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:11:37+00:00",
+ "updated": "2026-12-08T15:12:05+00:00",
  "week": 16,
  "owners": [
   "Kevin",
@@ -23,7 +23,7 @@
   "Kevin": 95,
   "Austin": 82,
   "Moskows": 60,
-  "MikeChuck": 79,
+  "MikeChuck": 80,
   "Grady": 77,
   "Woj": 77,
   "Rick": 91,
@@ -33,7 +33,7 @@
   "Kevin": 49,
   "Austin": 62,
   "Moskows": 84,
-  "MikeChuck": 64,
+  "MikeChuck": 65,
   "Grady": 67,
   "Woj": 67,
   "Rick": 52,
@@ -221,13 +221,13 @@
    "t": 0
   },
   "Seahawks": {
-   "w": 6,
+   "w": 7,
    "l": 5,
    "t": 0
   },
   "Cowboys": {
    "w": 5,
-   "l": 7,
+   "l": 8,
    "t": 0
   },
   "Broncos": {
@@ -1469,7 +1469,7 @@
     "Kevin": 95,
     "Austin": 82,
     "Moskows": 60,
-    "MikeChuck": 79,
+    "MikeChuck": 80,
     "Grady": 77,
     "Woj": 77,
     "Rick": 91,
@@ -1479,7 +1479,7 @@
     "Kevin": 0,
     "Austin": 2,
     "Moskows": 2,
-    "MikeChuck": 1,
+    "MikeChuck": 2,
     "Grady": 2,
     "Woj": 2,
     "Rick": 1,
