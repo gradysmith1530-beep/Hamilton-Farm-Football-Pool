@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:59:34+00:00",
+ "updated": "2026-12-11T20:29:55+00:00",
  "week": 16,
  "owners": [
   "Kevin",
@@ -24,7 +24,7 @@
   "Austin": 82,
   "Moskows": 60,
   "MikeChuck": 80,
-  "Grady": 77,
+  "Grady": 78,
   "Woj": 77,
   "Rick": 91,
   "Fritzletta": 86
@@ -34,7 +34,7 @@
   "Austin": 62,
   "Moskows": 84,
   "MikeChuck": 65,
-  "Grady": 67,
+  "Grady": 68,
   "Woj": 67,
   "Rick": 52,
   "Fritzletta": 58
@@ -286,13 +286,13 @@
    "t": 0
   },
   "Vikings": {
-   "w": 9,
+   "w": 10,
    "l": 3,
    "t": 0
   },
   "Patriots": {
    "w": 7,
-   "l": 5,
+   "l": 6,
    "t": 0
   },
   "Bills": {
@@ -1470,7 +1470,7 @@
     "Austin": 82,
     "Moskows": 60,
     "MikeChuck": 80,
-    "Grady": 77,
+    "Grady": 78,
     "Woj": 77,
     "Rick": 91,
     "Fritzletta": 86
@@ -1480,7 +1480,7 @@
     "Austin": 2,
     "Moskows": 2,
     "MikeChuck": 2,
-    "Grady": 2,
+    "Grady": 3,
     "Woj": 2,
     "Rick": 1,
     "Fritzletta": 2
