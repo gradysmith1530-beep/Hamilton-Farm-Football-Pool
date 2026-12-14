@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:15:49+00:00",
+ "updated": "2026-12-14T20:27:18+00:00",
  "week": 17,
  "owners": [
   "Kevin",
@@ -24,14 +24,14 @@
   "Austin": 24,
   "Moskows": 12,
   "MikeChuck": 27,
-  "Grady": 31,
+  "Grady": 32,
   "Woj": 22,
   "Rick": 34,
   "Fritzletta": 31
  },
  "losses": {
   "Kevin": 28,
-  "Austin": 27,
+  "Austin": 28,
   "Moskows": 40,
   "MikeChuck": 25,
   "Grady": 20,
@@ -102,7 +102,7 @@
   },
   "Packers": {
    "w": 7,
-   "l": 5,
+   "l": 6,
    "t": 0
   },
   "Bears": {
@@ -296,7 +296,7 @@
    "t": 0
   },
   "Bills": {
-   "w": 10,
+   "w": 11,
    "l": 2,
    "t": 0
   },
@@ -1494,7 +1494,7 @@
     "Austin": 24,
     "Moskows": 12,
     "MikeChuck": 27,
-    "Grady": 31,
+    "Grady": 32,
     "Woj": 22,
     "Rick": 34,
     "Fritzletta": 31
@@ -1504,7 +1504,7 @@
     "Austin": 1,
     "Moskows": 2,
     "MikeChuck": 3,
-    "Grady": 0,
+    "Grady": 1,
     "Woj": 1,
     "Rick": 1,
     "Fritzletta": 3
