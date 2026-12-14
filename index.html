@@ -46,6 +46,12 @@
   .rmain{display:grid;grid-template-columns:34px minmax(120px,1fr) auto;gap:14px;align-items:center}
   .rank{font-family:var(--mono);font-size:13px;color:var(--dim);text-align:right}
   .row.lead .rank{color:var(--amber)}
+  .crownbox{border:1px solid var(--amber);background:linear-gradient(180deg,rgba(255,176,32,.14),rgba(255,176,32,.03));padding:22px 20px;margin:0 0 22px;text-align:center}
+  .crownbox .k{font-size:44px;line-height:1}
+  .crownbox .t{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-top:8px}
+  .crownbox .n{font-family:var(--disp);font-weight:700;font-size:clamp(34px,6vw,56px);text-transform:uppercase;letter-spacing:.03em;line-height:1;margin-top:6px}
+  .crownbox .s{font-family:var(--mono);font-size:12px;color:var(--dim);margin-top:8px}
+  .row.champ .name::after{content:" \1F451";font-size:22px}
   .who{min-width:0}
   .name{font-family:var(--disp);font-size:26px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;line-height:1}
   .sub{font-family:var(--mono);font-size:10.5px;color:var(--dim);margin-top:5px;letter-spacing:.05em}
@@ -225,9 +231,21 @@ function render(){
     o, w: DATA.totals[o]||0, l: (DATA.losses||{})[o]||0, d: Math.max(0, last.gained[o]||0)
   })).sort((a,b) => b.w - a.w || a.o.localeCompare(b.o));
 
-  document.getElementById('standings').innerHTML = rows.map((r,i) => {
+  const champs = DATA.final ? (DATA.champion || []) : [];
+  document.getElementById('eyebrow').textContent = DATA.final
+    ? '2026 season · FINAL · regular season only'
+    : '2026 season · week ' + DATA.week + ' · updated ' + stamp(DATA.updated) +
+      (DATA.gamesLeft != null ? ' · ' + DATA.gamesLeft + ' regular-season games left' : '');
+  const crown = champs.length
+    ? '<div class="crownbox"><div class="k">\u{1F451}</div>' +
+      '<div class="t">' + (champs.length > 1 ? 'Co-champions' : 'Champion') + ' · 2026 HF Football</div>' +
+      '<div class="n">' + champs.map(esc).join(' &amp; ') + '</div>' +
+      '<div class="s">' + (DATA.totals[champs[0]]||0) + ' regular-season wins</div></div>'
+    : '';
+
+  document.getElementById('standings').innerHTML = crown + rows.map((r,i) => {
     const tied = i > 0 && rows[i-1].w === r.w;
-    return '<div class="row'+(openOwner===r.o?' open':'')+(i===0&&r.w>0?' lead':'')+'" data-owner="'+esc(r.o)+'">'+
+    return '<div class="row'+(openOwner===r.o?' open':'')+(i===0&&r.w>0?' lead':'')+(champs.includes(r.o)?' champ':'')+'" data-owner="'+esc(r.o)+'">'+
       '<div class="rmain">'+
         '<div class="rank">'+(tied ? '—' : i+1)+'</div>'+
         '<div class="who"><div class="name">'+esc(r.o)+'</div>'+
@@ -262,7 +280,7 @@ function detailHTML(owner){
     }).join('') + '</div>').join('') + '</div>';
 }
 /* ---------- one team's full season ---------- */
-const BUILD = "2026-08-26f";
+const BUILD = "2026-12-14";
 const ESPN_HOSTS = [
   "https://site.api.espn.com/apis/site/v2/sports/football",
   "https://site.web.api.espn.com/apis/site/v2/sports/football"
@@ -397,8 +415,16 @@ async function showSchedule(label){
     const league = LEAGUE_OF(entry.group);
     const id = await teamId(label, league);
     if (!id) throw new Error('no id');
-    const data = await espnGet('/' + league + '/teams/' + id + '/schedule');
-    const events = (data.events || []).slice().sort((a,b) => new Date(a.date) - new Date(b.date));
+    // ask for regular season (2) and postseason (3) by name; a blank request only
+    // returns whichever part ESPN calls "current", which is bowls-only in December
+    const parts = await Promise.all(['2','3'].map(st =>
+      espnGet('/' + league + '/teams/' + id + '/schedule?seasontype=' + st).catch(() => ({events: []}))));
+    const seen = new Set(), events = [];
+    for (const p of parts) for (const ev of (p.events || [])) {
+      if (seen.has(ev.id)) continue; seen.add(ev.id); events.push(ev);
+    }
+    events.sort((a,b) => new Date(a.date) - new Date(b.date));
+    if (!parts[0].events || !parts[0].events.length) throw new Error('no regular season from ESPN');
     if (events.length && box()) box().innerHTML = events.map(ev => gameRow(ev, label, id)).join('');
   } catch (err) {
     if (!saved && box()) box().innerHTML = '<div class="empty">Could not load this schedule.<br>' +
@@ -489,7 +515,11 @@ function renderLog(){
 function copyText(){
   const last = DATA.weeks[DATA.weeks.length-1] || {gained:{}};
   const rows = DATA.owners.map(o => ({o, w:DATA.totals[o]||0})).sort((a,b)=>b.w-a.w);
-  const txt = 'HF FOOTBALL — WEEK ' + DATA.week + '\n' + rows.map((r,i) => {
+  const champs = DATA.final ? (DATA.champion || []) : [];
+  const head = champs.length
+    ? 'HF FOOTBALL — FINAL\n\u{1F451} ' + (champs.length > 1 ? 'CO-CHAMPIONS: ' : 'CHAMPION: ') + champs.join(' & ') + '\n\n'
+    : 'HF FOOTBALL — WEEK ' + DATA.week + '\n';
+  const txt = head + rows.map((r,i) => {
     const d = Math.max(0, last.gained[r.o]||0);
     return (i+1)+'. '+r.o+' — '+r.w+(d>0?' (+'+d+')':'');
   }).join('\n');

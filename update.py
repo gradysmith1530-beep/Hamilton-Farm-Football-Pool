@@ -99,9 +99,26 @@ def team_games(league, team_id):
     Preseason (type 1), bowls, the college playoff and the NFL playoffs (type 3) are
     kept in the list so the site can show a full season, but they do not count.
     """
-    data = get_json("/%s/teams/%s/schedule" % (league, team_id))
+    # Ask for the regular season and the postseason by name. Left blank, ESPN only
+    # returns whichever part of the season is "current" -- so once bowl season starts,
+    # a blank request comes back with bowl games only and every regular-season win vanishes.
+    events, seen = [], set()
+    for stype_wanted in ("2", "3"):
+        try:
+            part = get_json("/%s/teams/%s/schedule?seasontype=%s" % (league, team_id, stype_wanted))
+        except Exception:  # noqa: BLE001
+            if stype_wanted == "2":
+                raise  # no regular season means no record -- let the caller fall back
+            continue   # no postseason listed yet is fine
+        for event in part.get("events", []):
+            key = str(event.get("id", "")) or json.dumps(event.get("date"))
+            if key in seen:
+                continue
+            seen.add(key)
+            events.append(event)
+
     rows = []
-    for event in data.get("events", []):
+    for event in events:
         comp = (event.get("competitions") or [{}])[0]
         kind = event.get("seasonType") or {}
         stype = str(kind.get("type", kind.get("id", 2)))
@@ -217,6 +234,17 @@ def main():
     with open(os.path.join(HERE, "teams.json"), encoding="utf-8") as fh:
         roster = json.load(fh)
 
+    path = os.path.join(HERE, "standings.json")
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as fh:
+                done = json.load(fh)
+            if done.get("final"):
+                print("Season is final. Champion: %s. Nothing to update." % " & ".join(done.get("champion") or []))
+                return
+        except Exception:  # noqa: BLE001
+            pass
+
     season_start = datetime.date.fromisoformat(roster["seasonStart"])
     today = datetime.date.today()
     week = week_number(today, season_start)
@@ -262,6 +290,18 @@ def main():
     if no_record:
         print("Fell back to the posted record (may include bowls) for: %s" % ", ".join(no_record))
 
+    # The season is over when every one of the 96 teams has its full regular season on file
+    # and every counting game (regular season, no title games) is final.
+    games_left = 0
+    complete = not unmatched and not no_record
+    for entry in roster["teams"]:
+        rows = schedules.get(entry["label"]) or []
+        counting = [r for r in rows if r["counts"]]
+        if not counting:
+            complete = False
+        games_left += sum(1 for r in counting if r["state"] != "post")
+    final = complete and games_left == 0
+
     totals = {owner: 0 for owner in roster["owners"]}
     losses = {owner: 0 for owner in roster["owners"]}
     for entry in roster["teams"]:
@@ -270,7 +310,6 @@ def main():
         losses[entry["owner"]] += rec["l"]
 
     # keep the week-by-week history from the last run
-    path = os.path.join(HERE, "standings.json")
     history = []
     if os.path.exists(path):
         try:
@@ -295,6 +334,11 @@ def main():
     else:
         history.append(row)
 
+    champion = []
+    if final:
+        best = max(totals.values())
+        champion = sorted(o for o in roster["owners"] if totals[o] == best)  # a tie means co-champions
+
     payload = {
         "updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
         "week": week,
@@ -309,6 +353,9 @@ def main():
         "espnIds": espn_ids,
         "weeks": history,
         "problems": {"unmatched": unmatched, "noRecord": no_record},
+        "gamesLeft": games_left,
+        "final": final,
+        "champion": champion,
     }
 
     with open(path, "w", encoding="utf-8") as fh:
@@ -326,6 +373,9 @@ def main():
     print("\nWeek %d standings:" % week)
     for owner in sorted(totals, key=lambda o: -totals[o]):
         print("  %-11s %3d wins  (%+d this week)" % (owner, totals[owner], gained[owner]))
+    print("\nRegular-season games still to play: %d" % games_left)
+    if final:
+        print("SEASON FINAL. Champion: %s" % " & ".join(champion))
     print("\nWrote standings.json and schedules.json")
 
     if unmatched:

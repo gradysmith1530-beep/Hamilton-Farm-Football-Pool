@@ -20,24 +20,24 @@
   "BIG12"
  ],
  "totals": {
-  "Kevin": 24,
-  "Austin": 24,
-  "Moskows": 12,
-  "MikeChuck": 27,
-  "Grady": 32,
-  "Woj": 22,
-  "Rick": 34,
-  "Fritzletta": 31
+  "Kevin": 96,
+  "Austin": 83,
+  "Moskows": 62,
+  "MikeChuck": 83,
+  "Grady": 79,
+  "Woj": 78,
+  "Rick": 92,
+  "Fritzletta": 89
  },
  "losses": {
-  "Kevin": 28,
-  "Austin": 28,
-  "Moskows": 40,
-  "MikeChuck": 25,
-  "Grady": 20,
-  "Woj": 28,
-  "Rick": 16,
-  "Fritzletta": 21
+  "Kevin": 52,
+  "Austin": 65,
+  "Moskows": 86,
+  "MikeChuck": 65,
+  "Grady": 69,
+  "Woj": 68,
+  "Rick": 54,
+  "Fritzletta": 59
  },
  "records": {
   "Rams": {
@@ -61,43 +61,43 @@
    "t": 0
   },
   "Georgia": {
-   "w": 0,
-   "l": 0,
+   "w": 11,
+   "l": 1,
    "t": 0
   },
   "Florida": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Wisconsin": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "UCLA": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   },
   "Virginia": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Wake Forrest": {
-   "w": 0,
-   "l": 0,
+   "w": 11,
+   "l": 1,
    "t": 0
   },
   "Utah": {
-   "w": 0,
+   "w": 12,
    "l": 0,
    "t": 0
   },
   "Colorado": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "Packers": {
@@ -121,43 +121,43 @@
    "t": 0
   },
   "Alabama": {
-   "w": 0,
-   "l": 0,
+   "w": 9,
+   "l": 3,
    "t": 0
   },
   "S Carolina": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Oregon": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Washington": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Notre Dame": {
-   "w": 0,
-   "l": 0,
+   "w": 11,
+   "l": 1,
    "t": 0
   },
   "N Carolina": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "TCU": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "UCF": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Falcons": {
@@ -181,43 +181,43 @@
    "t": 0
   },
   "Texas": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   },
   "Ole Miss": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Ohio State": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Rutgers": {
-   "w": 0,
-   "l": 0,
+   "w": 3,
+   "l": 9,
    "t": 0
   },
   "GA Tech": {
-   "w": 0,
-   "l": 0,
+   "w": 3,
+   "l": 9,
    "t": 0
   },
   "Pitt": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "AZ State": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Iowa State": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Seahawks": {
@@ -241,43 +241,43 @@
    "t": 0
   },
   "Auburn": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Arkansas": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "USC": {
-   "w": 0,
-   "l": 0,
+   "w": 9,
+   "l": 3,
    "t": 0
   },
   "Nebraska": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Clemson": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "FL State": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "Arizona": {
-   "w": 0,
-   "l": 0,
+   "w": 9,
+   "l": 3,
    "t": 0
   },
   "Baylor": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Eagles": {
@@ -301,43 +301,43 @@
    "t": 0
   },
   "Tennessee": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   },
   "Vandy": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "Minnesota": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Maryland": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "Cal": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "VA Tech": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Houston": {
-   "w": 0,
-   "l": 0,
+   "w": 9,
+   "l": 3,
    "t": 0
   },
   "K State": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "Redskins": {
@@ -361,43 +361,43 @@
    "t": 0
   },
   "LSU": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Oklahoma": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Penn State": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Michigan": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "Miami": {
-   "w": 0,
-   "l": 0,
+   "w": 11,
+   "l": 1,
    "t": 0
   },
   "NC State": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "Kansas": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "Okla State": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Lions": {
@@ -421,43 +421,43 @@
    "t": 0
   },
   "Missouri": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Miss State": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "Indiana": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   },
   "Iowa": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   },
   "Louisville": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Duke": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Cincinnati": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "West VA": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "49ers": {
@@ -481,43 +481,43 @@
    "t": 0
   },
   "Tex A&M": {
-   "w": 0,
-   "l": 0,
+   "w": 4,
+   "l": 8,
    "t": 0
   },
   "Kentucky": {
-   "w": 0,
-   "l": 0,
+   "w": 8,
+   "l": 4,
    "t": 0
   },
   "Illinois": {
-   "w": 0,
-   "l": 0,
+   "w": 6,
+   "l": 6,
    "t": 0
   },
   "NWestern": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "SMU": {
-   "w": 0,
-   "l": 0,
+   "w": 7,
+   "l": 5,
    "t": 0
   },
   "Syracuse": {
-   "w": 0,
-   "l": 0,
+   "w": 5,
+   "l": 7,
    "t": 0
   },
   "Texas Tech": {
-   "w": 0,
-   "l": 0,
+   "w": 11,
+   "l": 1,
    "t": 0
   },
   "BYU": {
-   "w": 0,
-   "l": 0,
+   "w": 10,
+   "l": 2,
    "t": 0
   }
  },
@@ -1466,38 +1466,38 @@
    "week": 16,
    "date": "2026-12-13",
    "totals": {
-    "Kevin": 23,
-    "Austin": 23,
-    "Moskows": 10,
-    "MikeChuck": 24,
-    "Grady": 31,
-    "Woj": 21,
-    "Rick": 33,
-    "Fritzletta": 28
+    "Kevin": 95,
+    "Austin": 82,
+    "Moskows": 60,
+    "MikeChuck": 80,
+    "Grady": 78,
+    "Woj": 77,
+    "Rick": 91,
+    "Fritzletta": 86
    },
    "gained": {
-    "Kevin": -72,
-    "Austin": -57,
-    "Moskows": -48,
-    "MikeChuck": -54,
-    "Grady": -44,
-    "Woj": -54,
-    "Rick": -57,
-    "Fritzletta": -56
+    "Kevin": 0,
+    "Austin": 2,
+    "Moskows": 2,
+    "MikeChuck": 2,
+    "Grady": 3,
+    "Woj": 2,
+    "Rick": 1,
+    "Fritzletta": 2
    }
   },
   {
    "week": 17,
    "date": "2026-12-14",
    "totals": {
-    "Kevin": 24,
-    "Austin": 24,
-    "Moskows": 12,
-    "MikeChuck": 27,
-    "Grady": 32,
-    "Woj": 22,
-    "Rick": 34,
-    "Fritzletta": 31
+    "Kevin": 96,
+    "Austin": 83,
+    "Moskows": 62,
+    "MikeChuck": 83,
+    "Grady": 79,
+    "Woj": 78,
+    "Rick": 92,
+    "Fritzletta": 89
    },
    "gained": {
     "Kevin": 1,
