@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:53:52+00:00",
+ "updated": "2026-12-15T08:08:23+00:00",
  "week": 17,
  "owners": [
   "Kevin",
@@ -26,7 +26,7 @@
   "MikeChuck": 83,
   "Grady": 79,
   "Woj": 78,
-  "Rick": 92,
+  "Rick": 93,
   "Fritzletta": 89
  },
  "losses": {
@@ -35,7 +35,7 @@
   "Moskows": 86,
   "MikeChuck": 65,
   "Grady": 69,
-  "Woj": 68,
+  "Woj": 69,
   "Rick": 54,
   "Fritzletta": 59
  },
@@ -352,7 +352,7 @@
   },
   "Steelers": {
    "w": 8,
-   "l": 4,
+   "l": 5,
    "t": 0
   },
   "Jets": {
@@ -416,7 +416,7 @@
    "t": 0
   },
   "Jaguars": {
-   "w": 8,
+   "w": 9,
    "l": 4,
    "t": 0
   },
@@ -1488,7 +1488,7 @@
   },
   {
    "week": 17,
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "totals": {
     "Kevin": 96,
     "Austin": 83,
@@ -1496,7 +1496,7 @@
     "MikeChuck": 83,
     "Grady": 79,
     "Woj": 78,
-    "Rick": 92,
+    "Rick": 93,
     "Fritzletta": 89
    },
    "gained": {
@@ -1506,7 +1506,7 @@
     "MikeChuck": 3,
     "Grady": 1,
     "Woj": 1,
-    "Rick": 1,
+    "Rick": 2,
     "Fritzletta": 3
    }
   }
@@ -1515,7 +1515,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 130,
+ "gamesLeft": 128,
  "final": false,
  "champion": []
 }
