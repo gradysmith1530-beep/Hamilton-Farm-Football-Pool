@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:59:52+00:00",
+ "updated": "2026-12-18T10:21:23+00:00",
  "week": 17,
  "owners": [
   "Kevin",
@@ -27,12 +27,12 @@
   "Grady": 79,
   "Woj": 78,
   "Rick": 93,
-  "Fritzletta": 89
+  "Fritzletta": 90
  },
  "losses": {
   "Kevin": 52,
   "Austin": 65,
-  "Moskows": 86,
+  "Moskows": 87,
   "MikeChuck": 65,
   "Grady": 69,
   "Woj": 69,
@@ -172,7 +172,7 @@
   },
   "Chargers": {
    "w": 2,
-   "l": 11,
+   "l": 12,
    "t": 0
   },
   "Titans": {
@@ -461,7 +461,7 @@
    "t": 0
   },
   "49ers": {
-   "w": 12,
+   "w": 13,
    "l": 1,
    "t": 0
   },
@@ -1488,7 +1488,7 @@
   },
   {
    "week": 17,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "totals": {
     "Kevin": 96,
     "Austin": 83,
@@ -1497,7 +1497,7 @@
     "Grady": 79,
     "Woj": 78,
     "Rick": 93,
-    "Fritzletta": 89
+    "Fritzletta": 90
    },
    "gained": {
     "Kevin": 1,
@@ -1507,7 +1507,7 @@
     "Grady": 1,
     "Woj": 1,
     "Rick": 2,
-    "Fritzletta": 3
+    "Fritzletta": 4
    }
   }
  ],
@@ -1515,7 +1515,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 128,
+ "gamesLeft": 126,
  "final": false,
  "champion": []
 }
