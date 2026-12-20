@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:38:51+00:00",
+ "updated": "2026-12-20T09:56:49+00:00",
  "week": 17,
  "owners": [
   "Kevin",
@@ -23,18 +23,18 @@
   "Kevin": 96,
   "Austin": 83,
   "Moskows": 62,
-  "MikeChuck": 83,
-  "Grady": 79,
+  "MikeChuck": 84,
+  "Grady": 80,
   "Woj": 78,
   "Rick": 93,
   "Fritzletta": 90
  },
  "losses": {
   "Kevin": 52,
-  "Austin": 65,
+  "Austin": 66,
   "Moskows": 87,
   "MikeChuck": 65,
-  "Grady": 69,
+  "Grady": 70,
   "Woj": 69,
   "Rick": 54,
   "Fritzletta": 59
@@ -107,7 +107,7 @@
   },
   "Bears": {
    "w": 11,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "Raiders": {
@@ -221,7 +221,7 @@
    "t": 0
   },
   "Seahawks": {
-   "w": 8,
+   "w": 9,
    "l": 5,
    "t": 0
   },
@@ -282,7 +282,7 @@
   },
   "Eagles": {
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "Vikings": {
@@ -296,7 +296,7 @@
    "t": 0
   },
   "Bills": {
-   "w": 11,
+   "w": 12,
    "l": 2,
    "t": 0
   },
@@ -1488,13 +1488,13 @@
   },
   {
    "week": 17,
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "totals": {
     "Kevin": 96,
     "Austin": 83,
     "Moskows": 62,
-    "MikeChuck": 83,
-    "Grady": 79,
+    "MikeChuck": 84,
+    "Grady": 80,
     "Woj": 78,
     "Rick": 93,
     "Fritzletta": 90
@@ -1503,8 +1503,8 @@
     "Kevin": 1,
     "Austin": 1,
     "Moskows": 2,
-    "MikeChuck": 3,
-    "Grady": 1,
+    "MikeChuck": 4,
+    "Grady": 2,
     "Woj": 1,
     "Rick": 2,
     "Fritzletta": 4
@@ -1515,7 +1515,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 126,
+ "gamesLeft": 122,
  "final": false,
  "champion": []
 }
