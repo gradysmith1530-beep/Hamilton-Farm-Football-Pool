@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T15:54:35+00:00",
- "week": 17,
+ "updated": "2026-12-21T11:32:30+00:00",
+ "week": 18,
  "owners": [
   "Kevin",
   "Austin",
@@ -20,44 +20,44 @@
   "BIG12"
  ],
  "totals": {
-  "Kevin": 96,
-  "Austin": 83,
-  "Moskows": 62,
-  "MikeChuck": 84,
+  "Kevin": 98,
+  "Austin": 84,
+  "Moskows": 64,
+  "MikeChuck": 85,
   "Grady": 80,
-  "Woj": 78,
-  "Rick": 93,
-  "Fritzletta": 90
+  "Woj": 79,
+  "Rick": 96,
+  "Fritzletta": 91
  },
  "losses": {
-  "Kevin": 52,
-  "Austin": 66,
-  "Moskows": 87,
-  "MikeChuck": 65,
-  "Grady": 70,
-  "Woj": 69,
+  "Kevin": 54,
+  "Austin": 68,
+  "Moskows": 88,
+  "MikeChuck": 67,
+  "Grady": 71,
+  "Woj": 71,
   "Rick": 54,
-  "Fritzletta": 59
+  "Fritzletta": 60
  },
  "records": {
   "Rams": {
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
   "Saints": {
-   "w": 3,
+   "w": 4,
    "l": 10,
    "t": 0
   },
   "Texans": {
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "Bengals": {
    "w": 9,
-   "l": 4,
+   "l": 5,
    "t": 0
   },
   "Georgia": {
@@ -101,7 +101,7 @@
    "t": 0
   },
   "Packers": {
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
@@ -112,12 +112,12 @@
   },
   "Raiders": {
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "Dolphins": {
    "w": 1,
-   "l": 12,
+   "l": 13,
    "t": 0
   },
   "Alabama": {
@@ -161,13 +161,13 @@
    "t": 0
   },
   "Falcons": {
-   "w": 3,
+   "w": 4,
    "l": 10,
    "t": 0
   },
   "Buccaneers": {
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "Chargers": {
@@ -176,7 +176,7 @@
    "t": 0
   },
   "Titans": {
-   "w": 2,
+   "w": 3,
    "l": 11,
    "t": 0
   },
@@ -227,17 +227,17 @@
   },
   "Cowboys": {
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "Broncos": {
-   "w": 10,
+   "w": 11,
    "l": 3,
    "t": 0
   },
   "Colts": {
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "Auburn": {
@@ -287,7 +287,7 @@
   },
   "Vikings": {
    "w": 10,
-   "l": 3,
+   "l": 4,
    "t": 0
   },
   "Patriots": {
@@ -342,21 +342,21 @@
   },
   "Redskins": {
    "w": 6,
-   "l": 6,
+   "l": 7,
    "t": 1
   },
   "Cardinals": {
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "Steelers": {
    "w": 8,
    "l": 5,
-   "t": 0
+   "t": 1
   },
   "Jets": {
-   "w": 4,
+   "w": 5,
    "l": 9,
    "t": 0
   },
@@ -401,12 +401,12 @@
    "t": 0
   },
   "Lions": {
-   "w": 10,
+   "w": 11,
    "l": 3,
    "t": 0
   },
   "Giants": {
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 1
   },
@@ -416,7 +416,7 @@
    "t": 0
   },
   "Jaguars": {
-   "w": 9,
+   "w": 10,
    "l": 4,
    "t": 0
   },
@@ -466,18 +466,18 @@
    "t": 0
   },
   "Panthers": {
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
   "Ravens": {
    "w": 4,
    "l": 9,
-   "t": 0
+   "t": 1
   },
   "Browns": {
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 0
   },
   "Tex A&M": {
@@ -1509,13 +1509,37 @@
     "Rick": 2,
     "Fritzletta": 4
    }
+  },
+  {
+   "week": 18,
+   "date": "2026-12-21",
+   "totals": {
+    "Kevin": 98,
+    "Austin": 84,
+    "Moskows": 64,
+    "MikeChuck": 85,
+    "Grady": 80,
+    "Woj": 79,
+    "Rick": 96,
+    "Fritzletta": 91
+   },
+   "gained": {
+    "Kevin": 2,
+    "Austin": 1,
+    "Moskows": 2,
+    "MikeChuck": 1,
+    "Grady": 0,
+    "Woj": 1,
+    "Rick": 3,
+    "Fritzletta": 1
+   }
   }
  ],
  "problems": {
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 122,
+ "gamesLeft": 98,
  "final": false,
  "champion": []
 }
