@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:59:34+00:00",
+ "updated": "2026-12-22T11:01:02+00:00",
  "week": 18,
  "owners": [
   "Kevin",
@@ -24,7 +24,7 @@
   "Austin": 84,
   "Moskows": 64,
   "MikeChuck": 85,
-  "Grady": 80,
+  "Grady": 81,
   "Woj": 79,
   "Rick": 96,
   "Fritzletta": 91
@@ -36,7 +36,7 @@
   "MikeChuck": 67,
   "Grady": 71,
   "Woj": 71,
-  "Rick": 54,
+  "Rick": 55,
   "Fritzletta": 60
  },
  "records": {
@@ -291,7 +291,7 @@
    "t": 0
   },
   "Patriots": {
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
@@ -412,7 +412,7 @@
   },
   "Chiefs": {
    "w": 9,
-   "l": 4,
+   "l": 5,
    "t": 0
   },
   "Jaguars": {
@@ -1512,13 +1512,13 @@
   },
   {
    "week": 18,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "totals": {
     "Kevin": 98,
     "Austin": 84,
     "Moskows": 64,
     "MikeChuck": 85,
-    "Grady": 80,
+    "Grady": 81,
     "Woj": 79,
     "Rick": 96,
     "Fritzletta": 91
@@ -1528,7 +1528,7 @@
     "Austin": 1,
     "Moskows": 2,
     "MikeChuck": 1,
-    "Grady": 0,
+    "Grady": 1,
     "Woj": 1,
     "Rick": 3,
     "Fritzletta": 1
@@ -1539,7 +1539,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 98,
+ "gamesLeft": 96,
  "final": false,
  "champion": []
 }
