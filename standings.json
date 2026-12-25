@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:29:20+00:00",
+ "updated": "2026-12-25T11:20:32+00:00",
  "week": 18,
  "owners": [
   "Kevin",
@@ -20,7 +20,7 @@
   "BIG12"
  ],
  "totals": {
-  "Kevin": 98,
+  "Kevin": 99,
   "Austin": 84,
   "Moskows": 64,
   "MikeChuck": 85,
@@ -34,7 +34,7 @@
   "Austin": 68,
   "Moskows": 88,
   "MikeChuck": 67,
-  "Grady": 71,
+  "Grady": 72,
   "Woj": 71,
   "Rick": 55,
   "Fritzletta": 60
@@ -51,7 +51,7 @@
    "t": 0
   },
   "Texans": {
-   "w": 5,
+   "w": 6,
    "l": 9,
    "t": 0
   },
@@ -282,7 +282,7 @@
   },
   "Eagles": {
    "w": 4,
-   "l": 10,
+   "l": 11,
    "t": 0
   },
   "Vikings": {
@@ -1512,9 +1512,9 @@
   },
   {
    "week": 18,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "totals": {
-    "Kevin": 98,
+    "Kevin": 99,
     "Austin": 84,
     "Moskows": 64,
     "MikeChuck": 85,
@@ -1524,7 +1524,7 @@
     "Fritzletta": 91
    },
    "gained": {
-    "Kevin": 2,
+    "Kevin": 3,
     "Austin": 1,
     "Moskows": 2,
     "MikeChuck": 1,
@@ -1539,7 +1539,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 96,
+ "gamesLeft": 94,
  "final": false,
  "champion": []
 }
