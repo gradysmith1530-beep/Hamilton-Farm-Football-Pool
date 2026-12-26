@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:27:00+00:00",
+ "updated": "2026-12-26T10:49:46+00:00",
  "week": 18,
  "owners": [
   "Kevin",
@@ -21,19 +21,19 @@
  ],
  "totals": {
   "Kevin": 99,
-  "Austin": 84,
+  "Austin": 85,
   "Moskows": 64,
-  "MikeChuck": 85,
-  "Grady": 81,
+  "MikeChuck": 86,
+  "Grady": 82,
   "Woj": 79,
   "Rick": 96,
   "Fritzletta": 91
  },
  "losses": {
-  "Kevin": 54,
-  "Austin": 68,
+  "Kevin": 55,
+  "Austin": 69,
   "Moskows": 88,
-  "MikeChuck": 67,
+  "MikeChuck": 68,
   "Grady": 72,
   "Woj": 71,
   "Rick": 55,
@@ -42,7 +42,7 @@
  "records": {
   "Rams": {
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0
   },
   "Saints": {
@@ -102,11 +102,11 @@
   },
   "Packers": {
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0
   },
   "Bears": {
-   "w": 11,
+   "w": 12,
    "l": 3,
    "t": 0
   },
@@ -221,7 +221,7 @@
    "t": 0
   },
   "Seahawks": {
-   "w": 9,
+   "w": 10,
    "l": 5,
    "t": 0
   },
@@ -232,7 +232,7 @@
   },
   "Broncos": {
    "w": 11,
-   "l": 3,
+   "l": 4,
    "t": 0
   },
   "Colts": {
@@ -296,7 +296,7 @@
    "t": 0
   },
   "Bills": {
-   "w": 12,
+   "w": 13,
    "l": 2,
    "t": 0
   },
@@ -1512,23 +1512,23 @@
   },
   {
    "week": 18,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "totals": {
     "Kevin": 99,
-    "Austin": 84,
+    "Austin": 85,
     "Moskows": 64,
-    "MikeChuck": 85,
-    "Grady": 81,
+    "MikeChuck": 86,
+    "Grady": 82,
     "Woj": 79,
     "Rick": 96,
     "Fritzletta": 91
    },
    "gained": {
     "Kevin": 3,
-    "Austin": 1,
+    "Austin": 2,
     "Moskows": 2,
-    "MikeChuck": 1,
-    "Grady": 1,
+    "MikeChuck": 2,
+    "Grady": 2,
     "Woj": 1,
     "Rick": 3,
     "Fritzletta": 1
@@ -1539,7 +1539,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 94,
+ "gamesLeft": 88,
  "final": false,
  "champion": []
 }
