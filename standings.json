@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:15:47+00:00",
+ "updated": "2026-12-29T12:02:00+00:00",
  "week": 19,
  "owners": [
   "Kevin",
@@ -26,7 +26,7 @@
   "MikeChuck": 86,
   "Grady": 82,
   "Woj": 81,
-  "Rick": 98,
+  "Rick": 99,
   "Fritzletta": 93
  },
  "losses": {
@@ -36,7 +36,7 @@
   "MikeChuck": 70,
   "Grady": 74,
   "Woj": 73,
-  "Rick": 55,
+  "Rick": 56,
   "Fritzletta": 62
  },
  "records": {
@@ -401,13 +401,13 @@
    "t": 0
   },
   "Lions": {
-   "w": 11,
+   "w": 12,
    "l": 3,
    "t": 0
   },
   "Giants": {
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 1
   },
   "Chiefs": {
@@ -1536,7 +1536,7 @@
   },
   {
    "week": 19,
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "totals": {
     "Kevin": 101,
     "Austin": 86,
@@ -1544,7 +1544,7 @@
     "MikeChuck": 86,
     "Grady": 82,
     "Woj": 81,
-    "Rick": 98,
+    "Rick": 99,
     "Fritzletta": 93
    },
    "gained": {
@@ -1554,7 +1554,7 @@
     "MikeChuck": 0,
     "Grady": 0,
     "Woj": 1,
-    "Rick": 2,
+    "Rick": 3,
     "Fritzletta": 2
    }
   }
@@ -1563,7 +1563,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 66,
+ "gamesLeft": 64,
  "final": false,
  "champion": []
 }
