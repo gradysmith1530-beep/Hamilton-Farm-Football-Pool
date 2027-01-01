@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:19:34+00:00",
+ "updated": "2027-01-01T12:13:20+00:00",
  "week": 19,
  "owners": [
   "Kevin",
@@ -20,7 +20,7 @@
   "BIG12"
  ],
  "totals": {
-  "Kevin": 101,
+  "Kevin": 102,
   "Austin": 86,
   "Moskows": 66,
   "MikeChuck": 86,
@@ -37,7 +37,7 @@
   "Grady": 74,
   "Woj": 73,
   "Rick": 56,
-  "Fritzletta": 62
+  "Fritzletta": 63
  },
  "records": {
   "Rams": {
@@ -56,7 +56,7 @@
    "t": 0
   },
   "Bengals": {
-   "w": 10,
+   "w": 11,
    "l": 5,
    "t": 0
   },
@@ -472,7 +472,7 @@
   },
   "Ravens": {
    "w": 5,
-   "l": 9,
+   "l": 10,
    "t": 1
   },
   "Browns": {
@@ -1536,9 +1536,9 @@
   },
   {
    "week": 19,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "totals": {
-    "Kevin": 101,
+    "Kevin": 102,
     "Austin": 86,
     "Moskows": 66,
     "MikeChuck": 86,
@@ -1548,7 +1548,7 @@
     "Fritzletta": 93
    },
    "gained": {
-    "Kevin": 1,
+    "Kevin": 2,
     "Austin": 1,
     "Moskows": 2,
     "MikeChuck": 0,
@@ -1563,7 +1563,7 @@
   "unmatched": [],
   "noRecord": []
  },
- "gamesLeft": 64,
+ "gamesLeft": 62,
  "final": false,
  "champion": []
 }
